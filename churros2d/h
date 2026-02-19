@@ -1,0 +1,8 @@
+tarea 
+crear una carpeta llamada perros2d en local, y crear un formulario html que pida cuantos perros quiere y con que billete me esta pagando.
+
+al final me tiene que mostrar cuanto vale comprar y cuanto le tengo que devolver al cliente.
+el perro vale 9000.
+
+y si la venta es mayor de 60 mil le aplicamos el 20% de descuento:
+la venta, el descuento s se aplica y caunto es lo que hay que devolver
